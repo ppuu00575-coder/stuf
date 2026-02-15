@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تقديم إدارة استديو درع</title>
+    <style>
+        body {
+            background: #0d0d0d;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .form-container {
+            max-width: 400px;
+            margin: auto;
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 12px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #444;
+            background: #111;
+            color: #fff;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 10px;
+            background: #3b82f6;
+            border: none;
+            border-radius: 5px;
+            color: #fff;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>تقديم إدارة</h2>
+
+        <!-- ضع رابط Formspree هنا -->
+        <form action="https://formspree.io/f/mdalgpnb" method="POST">
+
+            <div class="form-group">
+                <label>اسمك</label>
+                <input type="text" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label>عمرك</label>
+                <input type="number" name="age" required>
+            </div>
+
+            <div class="form-group">
+                <label>بلدك</label>
+                <input type="text" name="country" required>
+            </div>
+
+            <div class="form-group">
+                <label>خبرتك</label>
+                <textarea name="experience" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>مدة تفاعلك</label>
+                <input type="text" name="activity" required>
+            </div>
+
+            <button class="btn" type="submit">إرسال التقديم</button>
+        </form>
+    </div>
+
+</body>
+</html>
